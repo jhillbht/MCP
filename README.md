@@ -51,6 +51,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Search1API](https://github.com/fatwang2/search1api-mcp)** - One API for Search, Crawling, and Sitemaps
 - **[Qdrant](https://github.com/qdrant/mcp-server-qdrant/)** - Implement semantic memory layer on top of the Qdrant vector search engine
 - **[Metoro](https://github.com/metoro-io/metoro-mcp-server)** - Query and interact with kubernetes environments monitored by Metoro
+- **[Forbidden Peach](https://forbiddenpeach.adamland.net/mcp)** - Free AI story videos.
 
 🌎 Community Servers
 ------------------
